@@ -12,14 +12,47 @@
 
 所以，除了 Chocolate Doom 並沒有一個廣泛通用、獨立叫做「香草 Doom」的執行檔，更多是「香草風格／vanilla-like」這種形容詞，用來描述玩法與相容層級，而 Chocolate Doom 是最代表性的其中一個實作。
 
-[1](https://www.[reddit](https://www.reddit.com/r/Doom/comments/326hy2/chocolate_doom_doesnt_appreciate_your_skillz/).com/r/Doom/comments/326hy2/chocolate_doom_doesnt_appreciate_your_skillz/)
-[2](https://www.reddit.com/r/DoomMods/comments/1er2nl0/a_vanillalike_brutal_doom_experience_quick_guide/)
-[3](https://www.reddit.com/r/Doom/comments/z3a0zs/vanillalike_campaignepisode_wad_recommendations/)
-[4](https://bethesda.net/zh-CN/article/6PkuVsvLo5Pe3UkucXj8U9/new-add-on-doom-zero)
-[5](https://zh.moegirl.org.cn/zh-tw/Vanillaware)
-[6](https://gnn.gamer.com.tw/detail.php?sn=264386)
-[7](https://www.gcores.com/articles/151414)
-[8](https://zh.wikipedia.org/zh-tw/%E6%AF%80%E6%BB%85%E6%88%B0%E5%A3%AB%E7%B3%BB%E5%88%97)
-[9](https://tw.shop.battle.net/zh-tw/family/doom-the-dark-ages)
-[10](https://www.xbox.com/zh-TW/xbox-game-pass/play-day-one)
-[11](https://www.youtube.com/watch?v=-k62MbyPMkY)
+
+Chocolate Doom 玩家討論串，談鍵位與「香草體驗」細節：
+https://www.reddit.com/r/Doom/comments/326hy2/chocolate_doom_doesnt_appreciate_your_skillz/
+​
+
+Brutal Doom 中實現「香草味」體驗的快速指南：
+https://www.reddit.com/r/DoomMods/comments/1er2nl0/a_vanillalike_brutal_doom_experience_quick_guide/
+​
+
+推薦各種「vanilla-like」戰役／章節 WAD 的討論串：
+https://www.reddit.com/r/Doom/comments/z3a0zs/vanillalike_campaignepisode_wad_recommendations/
+​
+
+Bethesda 官方介紹追加內容《DOOM Zero》：
+https://bethesda.net/zh-CN/article/6PkuVsvLo5Pe3UkucXj8U9/new-add-on-doom-zero
+​
+
+萌娘百科「Vanillaware／香草社」條目：
+https://zh.moegirl.org.cn/zh-tw/Vanillaware
+​
+
+巴哈 GNN：ATLUS × 香草社新作新聞：
+https://gnn.gamer.com.tw/detail.php?sn=264386
+​
+
+機核網香草社專題文章：
+https://www.gcores.com/articles/151414
+​
+
+維基百科《毀滅戰士系列》條目：
+https://zh.wikipedia.org/zh-tw/%E6%AF%80%E6%BB%85%E6%88%B0%E5%A3%AB%E7%B3%BB%E5%88%97
+​
+
+暴雪台灣 Doom 系列商品／頁面：
+https://tw.shop.battle.net/zh-tw/family/doom-the-dark-ages
+​
+
+Xbox Game Pass「上市當天遊玩」說明頁：
+https://www.xbox.com/zh-TW/xbox-game-pass/play-day-one
+​
+
+超粒方《毀滅戰士》介紹影片：
+https://www.youtube.com/watch?v=-k62MbyPMkY
+​
